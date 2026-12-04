@@ -8,7 +8,7 @@ tags:
 - **Source:** N/A
 
 ## What we know
--## Racial Population Distribution
+- Racial Population Distribution
 
 Approximate percentages of the world's settled humanoid population.
 - Human — 32%
