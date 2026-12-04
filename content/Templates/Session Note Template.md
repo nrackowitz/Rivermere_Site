@@ -1,7 +1,7 @@
 ---
 draft: true
 tags:
-  - "#SessionNote"
+  - "#Session"
 ---
 
 **Date:** {{date}}

@@ -1,6 +1,5 @@
 ---
 title: Rivermere
-description: Maps, session notes, and people from the Rivermere campaign.
 ---
 
 ![Regional map of Rivermere](Attachments/Regional-Map.png)
