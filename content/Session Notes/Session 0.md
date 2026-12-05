@@ -1,0 +1,98 @@
+---
+draft: false
+tags:
+  - "#Session"
+---
+
+**Date:** 2026-12-04
+
+## Synopsis
+
+## Session Notes
+- Starting in Rivermere
+- Top jobs in Rivermere (excluding Tobacco)
+	- Hotel/Inn employee (many of them)
+		- Many adventurers and guilds traveling through
+		- Can keep their shit
+	- Cigar Lounge/Bar
+	- Farming
+	- Most common would be handyman, carting guy
+	- Civil Servant/Guard
+	- Fight club fighter (think UFC)
+- Global Geography
+	- [[Evergreen]] is the most populated continent due to its large number of evergreen trees.
+		- Location of the [[The Big Ass War]] 
+	- 2 nearly Greenland-sized islands on the current landmass, one far more populated
+	- The less cultivated island is called Cuba
+	- 11 Moons that surround the planet 
+		- Tides fluctuate easily
+- Sea monsters are common; unsure if underwater people exist 
+- Guilds are privatized organizations, similar to an LLC
+	- Can be academic or adventure-focused
+	- Looked on favorably by city councils
+	- 4-20 people
+- Starting situation
+	- Randomly generated, relatively wealthy 
+- Start with one feat; can drop to a dump stat for an extra feat 
+- Changlings
+	- Cannibals
+	- Huge problem
+	- Lawful evil
+	- Huge problem everywhere
+	- Many towns are wary of new people for this reason
+		- Guards assigned to travelers 
+- Necromancy is a struggle
+	- Due to creatures who are deer-sized and deer in look but dig up and eat bodies of the undead
+	- Disease like leprosy is common in cities where body parts are decayed 
+	- Hunted by the creatures
+	- Also due to [[The Grey]] 
+	- Hard to find a body
+	- Very frowned upon; struggle to respect dead bodies, so it is very disrespectful
+- Teleporting around and conjuring is well liked, as with druid magic, except for the fey
+- Rangers are highly respected; Paladins do well
+- [[The Grey]] upturns graves 
+- The Witness
+	- A person, presumably a man, creature of some sort
+	- Only ever seen at natural disasters, at a distance observing
+		- Only large ones
+	- Greenish robes with a little silver on the bottom, hook-shaped staff with a bell, face covered by the hood
+- Bees are the size of a softball 
+	- Mead is the drink
+- Drunkenness
+	- Muted cigar magic
+		- Alcohol flushes out nicotine
+	- 2d20, feel like you do the top, do the bottom 
+- Fight Club
+	- Roofless building, walls covered, 5 food wood rails like an animal pen 
+		- Combo of wrestling (Greco-Roman), bare-knuckle boxing
+		- Individual and group fights
+		- No casters except an outside aid in an agreed one-on-one
+		- Locals gamble on matches and merchants sponsor 
+		- Bookies are common, but not major 
+			- Is Will's character my character's bookie?
+			- Thrown fights perhaps
+	- Gold scales based on win or loss as well as notoriety
+	- Bookies make lots 
+	- Gambling is legal in [[Rivermere]], but [[Chief Thlayli]] keeps pretty intense tabs on things if it gets too far
+	- Will would be a secret bookie; nothing written down; it's all mental
+	- On roof of the tavern 
+		- Inn is a different building
+	- Expensive 
+		- 2 silver for a room
+		- 3 silver for a decent meal
+		- 5 for a solid meal
+		- 2-5 silver for a few drinks, up to my tastes 
+	- Monthly modest lodging 3-6 gold
+	- Basic clothing is 1-3 gold
+- Noah's character was just about destitute when Will's character met him a few months ago, just starting to turn around financially while working with him
+- Bookie practices are sketchy at best
+	- Constant bribes, so making medium amounts 
+- Noah's character can feel magic users helping him thanks to Will's character but does not know who
+- Both pulling 5-15 gold from each fight, probably sitting on at least 50 gold each
+- [[Chief Thlayli]] attends fights frequently
+	- Aware of Will's character's methods and occasionally asks for help for certain not-so-well-off individuals' bets
+- Smoking can be suspicious; places are sometimes inappropriate 
+- Decently patriarchal society but not badly so
+## Character Journal
+- **How I’m feeling:** 
+- **What I plan to do next:** 
